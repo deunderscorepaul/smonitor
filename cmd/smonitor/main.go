@@ -13,13 +13,13 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/api"
-	"github.com/smonitor/smonitor/internal/cli"
-	"github.com/smonitor/smonitor/internal/config"
-	"github.com/smonitor/smonitor/internal/coordinator"
-	"github.com/smonitor/smonitor/internal/model"
-	"github.com/smonitor/smonitor/internal/scanner"
-	"github.com/smonitor/smonitor/internal/storage"
+	"smonitor/internal/api"
+	"smonitor/internal/cli"
+	"smonitor/internal/config"
+	"smonitor/internal/coordinator"
+	"smonitor/internal/model"
+	"smonitor/internal/scanner"
+	"smonitor/internal/storage"
 )
 
 var version = "1.0.0"

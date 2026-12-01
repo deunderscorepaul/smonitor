@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/model"
-	"github.com/smonitor/smonitor/internal/storage"
+	"smonitor/internal/model"
+	"smonitor/internal/storage"
 )
 
 // Server provides a lightweight REST API for external integrations alongside the SQLite WAL file.

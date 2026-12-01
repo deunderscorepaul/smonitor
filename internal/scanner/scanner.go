@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/model"
+	"smonitor/internal/model"
 )
 
 const (

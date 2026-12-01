@@ -1,4 +1,4 @@
-module github.com/smonitor/smonitor
+module smonitor
 
 go 1.26.0
 

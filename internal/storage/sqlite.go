@@ -10,7 +10,7 @@ import (
 
 	_ "modernc.org/sqlite" // Pure-Go SQLite driver (CGO-free static compilation)
 
-	"github.com/smonitor/smonitor/internal/model"
+	"smonitor/internal/model"
 )
 
 // Storage defines the persistence interface for monitored hosts, traceroutes, events, and metrics.

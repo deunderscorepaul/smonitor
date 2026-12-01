@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/model"
+	"smonitor/internal/model"
 )
 
 var (

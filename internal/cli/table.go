@@ -6,7 +6,7 @@ import (
 	"os"
 	"text/tabwriter"
 
-	"github.com/smonitor/smonitor/internal/model"
+	"smonitor/internal/model"
 )
 
 // PrintHostTable outputs a clear tabular overview of monitored network hosts.

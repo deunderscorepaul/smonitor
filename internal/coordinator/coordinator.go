@@ -8,10 +8,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/config"
-	"github.com/smonitor/smonitor/internal/model"
-	"github.com/smonitor/smonitor/internal/scanner"
-	"github.com/smonitor/smonitor/internal/storage"
+	"smonitor/internal/config"
+	"smonitor/internal/model"
+	"smonitor/internal/scanner"
+	"smonitor/internal/storage"
 )
 
 // Coordinator orchestrates reading IP ranges, running ping sweeps and traceroutes,

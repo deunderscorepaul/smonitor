@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/smonitor/smonitor/internal/model"
-	"github.com/smonitor/smonitor/internal/storage"
+	"smonitor/internal/model"
+	"smonitor/internal/storage"
 )
 
 func TestAPIServer(t *testing.T) {

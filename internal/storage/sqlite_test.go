@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/model"
+	"smonitor/internal/model"
 )
 
 func TestHostLifecycleAndLastReachablePreservation(t *testing.T) {

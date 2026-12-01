@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/smonitor/smonitor/internal/model"
-	"github.com/smonitor/smonitor/internal/scanner"
-	"github.com/smonitor/smonitor/internal/storage"
+	"smonitor/internal/model"
+	"smonitor/internal/scanner"
+	"smonitor/internal/storage"
 )
 
 type mockEngine struct {

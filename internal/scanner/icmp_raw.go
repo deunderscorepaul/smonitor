@@ -17,7 +17,7 @@ import (
 	"golang.org/x/net/icmp"
 	"golang.org/x/net/ipv4"
 
-	"github.com/smonitor/smonitor/internal/model"
+	"smonitor/internal/model"
 )
 
 // ICMPScanner implements native ICMPv4 ping sweeps and TTL-based traceroute using raw sockets
